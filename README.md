@@ -46,7 +46,7 @@ Analysis of marketing campaign performance, customer profiles, and conversion ra
 
 ## Languages
 
-- Portuguese: Native
+- Portuguese: Fluent
 - English: Fluent
 - Spanish: Intermediate
 - French: Beginner
